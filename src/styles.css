@@ -1,0 +1,100 @@
+body,
+html,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background: linear-gradient(white 10%,blue);
+}
+.page {
+  padding: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #fff;
+}
+.card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(20, 20, 60, 0.06);
+  width: 100%;
+}
+h2 {
+  margin-top: 0;
+  color: black;
+}
+input {
+  width: 100%;
+  padding: 8px 10px;
+  margin: 6px 0 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+button {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  background: #2563eb;
+  color: #fff;
+}
+button:active {
+  transform: translateY(1px);
+}
+.list {
+  margin-top: 16px;
+  color: #2563eb;
+}
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+  background: #fff;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border: 1px solid white;
+}
+.list-item:hover {
+  box-shadow: 0 4px 14px rgba(20, 20, 60, 0.06);
+}
+.muted {
+  color: #6b7280;
+  font-size: 13px;
+}
+.salary {
+  font-weight: 600;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.chartCard {
+  margin-top: 18px;
+  background: #fff;
+  padding: 12px;
+  border-radius: 8px;
+}
+.error {
+  color: #ef4444;
+}
+.hint {
+  font-size: 13px;
+  color: #6b7280;
+}
+.cameraSection {
+  margin-top: 12px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.cameraPreview {
+}

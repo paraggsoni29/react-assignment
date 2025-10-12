@@ -1,0 +1,12 @@
+[
+{ "id": 1, "name": "John Doe", "designation": "Software Engineer", "salary": 80000, "city": "New York", "email":"john@example.com" },
+{ "id": 2, "name": "Jane Smith", "designation": "Project Manager", "salary": 95000, "city": "Los Angeles", "email":"jane@example.com" },
+{ "id": 3, "name": "Michael Johnson", "designation": "Data Analyst", "salary": 70000, "city": "Chicago", "email":"michael@example.com" },
+{ "id": 4, "name": "Emily Davis", "designation": "UX Designer", "salary": 68000, "city": "San Francisco", "email":"emily@example.com" },
+{ "id": 5, "name": "William Brown", "designation": "QA Engineer", "salary": 60000, "city": "Houston", "email":"william@example.com" },
+{ "id": 6, "name": "Olivia Wilson", "designation": "DevOps Engineer", "salary": 87000, "city": "Seattle", "email":"olivia@example.com" },
+{ "id": 7, "name": "James Taylor", "designation": "Backend Developer", "salary": 82000, "city": "Boston", "email":"james@example.com" },
+{ "id": 8, "name": "Sophia Anderson", "designation": "Frontend Developer", "salary": 78000, "city": "Austin", "email":"sophia@example.com" },
+{ "id": 9, "name": "Benjamin Thomas", "designation": "Architect", "salary": 120000, "city": "Denver", "email":"benjamin@example.com" },
+{ "id": 10, "name": "Charlotte Martinez", "designation": "Business Analyst", "salary": 71000, "city": "Miami", "email":"charlotte@example.com" }
+]
